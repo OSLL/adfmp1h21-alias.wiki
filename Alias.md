@@ -16,3 +16,4 @@
 - раунд ограничен временем, по истечению которого новые слова не добавляются.
 
 [Макет](https://marvelapp.com/prototype/818f9b6)
+![Android: Hello world](https://github.com/OSLL/adfmp1h21-alias/blob/dev/screenshots/AndroidHello.gif)
