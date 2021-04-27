@@ -26,4 +26,4 @@
 - в конце раунда уточнить правильно отвеченные слова.
 
 [Макет](https://marvelapp.com/prototype/818f9b6)
-![Android: Hello world](https://github.com/OSLL/adfmp1h21-alias/blob/master/screenshots/AndroidHello.gif)
+![Android: Hello world](https://github.com/OSLL/adfmp1h21-alias/blob/master/screenshots/task1/AndroidHello.gif)
